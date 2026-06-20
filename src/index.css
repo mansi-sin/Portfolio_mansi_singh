@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-zinc-50 text-zinc-900 font-sans antialiased;
+  }
+}
+
+@layer components {
+  .solid-card {
+    @apply bg-white border border-zinc-200 rounded-none shadow-sm transition-shadow hover:shadow-md;
+  }
+  
+  .text-accent {
+    @apply text-orange-600;
+  }
+  
+  .nav-link {
+    @apply transition-colors duration-300 hover:text-orange-600 font-medium;
+  }
+}
